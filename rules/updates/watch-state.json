@@ -2,7 +2,7 @@
  "insurance-act": {
   "name": "保險法（全國法規資料庫）",
   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002",
-  "checkedAt": "2026-12-18T05:25:11.406Z",
+  "checkedAt": "2026-12-19T05:14:28.493Z",
   "changedAt": "2026-10-15T05:39:28.188Z",
   "failures": 0,
   "followed": {},
@@ -527,7 +527,7 @@
  "ib-news": {
   "name": "金融監督管理委員會保險局 首頁公告",
   "url": "https://www.ib.gov.tw/",
-  "checkedAt": "2026-12-18T05:25:11.406Z",
+  "checkedAt": "2026-12-19T05:14:28.493Z",
   "changedAt": "2026-12-18T05:25:11.406Z",
   "failures": 0,
   "followed": {},
@@ -540,8 +540,8 @@
  "tii-home": {
   "name": "財團法人保險事業發展中心 首頁公告",
   "url": "https://www.tii.org.tw/",
-  "checkedAt": "2026-12-18T05:25:11.406Z",
-  "changedAt": "2026-12-18T05:25:11.406Z",
+  "checkedAt": "2026-12-19T05:14:28.493Z",
+  "changedAt": "2026-12-19T05:14:28.493Z",
   "failures": 0,
   "followed": {
    "中心公告": "https://www.tii.org.tw/tii/bulletin/",
@@ -591,9 +591,7 @@
     "電子保單認證及存證業務簡介"
    ],
    "法規草案預告": [
-    "金融監督管理委員會 Maintenance Page",
-    "網站維護，稍侯即將提供服務!",
-    "金融監督管理委員會 敬啟"
+    "FORBIDDEN"
    ]
   },
   "lines": [
@@ -724,9 +722,7 @@
    "[中心公告] 電話：886-2-2397-2227 &emsp; E-mail： adm@tii.org.tw",
    "[中心公告] 資安及個資政策",
    "[中心公告] / 隱私權聲明",
-   "[法規草案預告] 金融監督管理委員會 Maintenance Page",
-   "[法規草案預告] 網站維護，稍侯即將提供服務!",
-   "[法規草案預告] 金融監督管理委員會 敬啟"
+   "[法規草案預告] FORBIDDEN"
   ]
  }
 }
